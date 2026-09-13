@@ -1,0 +1,2635 @@
+{
+  "Tiệc FPT 4 mâm": {
+    "mon": [
+      "Súp gà kem ngô (TVTĐ V3.3)",
+      "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+      "Nem chay Trống Đồng (TVTĐ V3.3)",
+      "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+      "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+      "Mực chiên xù (TVTĐ V3.3)",
+      "Cải chíp xào nấm (TVTĐ V3.3)",
+      "Canh măng móng giò (TVTĐ V3.3)",
+      "Cơm trắng (TVTĐ V3.3)",
+      "Xôi Hoàng phố (TVTĐ V3.3)",
+      "Chè trân châu long nhãn (TVTĐ V3.3)",
+      "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)"
+    ],
+    "mam": {
+      "Súp gà kem ngô (TVTĐ V3.3)": 4,
+      "Nộm ngó sen tai lợn (TVTĐ V3.3)": 4,
+      "Nem chay Trống Đồng (TVTĐ V3.3)": 4,
+      "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)": 4,
+      "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)": 4,
+      "Mực chiên xù (TVTĐ V3.3)": 4,
+      "Cải chíp xào nấm (TVTĐ V3.3)": 4,
+      "Canh măng móng giò (TVTĐ V3.3)": 4,
+      "Cơm trắng (TVTĐ V3.3)": 4,
+      "Xôi Hoàng phố (TVTĐ V3.3)": 4,
+      "Chè trân châu long nhãn (TVTĐ V3.3)": 4,
+      "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)": 4
+    },
+    "chi_tiet": [
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Súp gà kem ngô (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604210",
+        "Tên Nguyên Liệu": "Ngô kem(hàng VN)",
+        "Quy Cách": "Hộp 450gr",
+        "ĐVT": "Hộp",
+        "Định Lượng M10": 0.4722222222,
+        "Tổng Cộng": 1.8888888888
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Súp gà kem ngô (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0105002",
+        "Tên Nguyên Liệu": "Trứng gà đỏ",
+        "Quy Cách": "",
+        "ĐVT": "quả",
+        "Định Lượng M10": 0.6,
+        "Tổng Cộng": 2.4
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Súp gà kem ngô (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604055",
+        "Tên Nguyên Liệu": "Bột năng Tài Ký ( 1kg/gói, 1T=10 gói )",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.06,
+        "Tổng Cộng": 0.24
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Súp gà kem ngô (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201142",
+        "Tên Nguyên Liệu": "Cà rốt Tàu",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.1,
+        "Tổng Cộng": 0.4
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Súp gà kem ngô (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601058",
+        "Tên Nguyên Liệu": "Bột nền gà Knor (1.5kg/Hộp, 1T=6H)",
+        "Quy Cách": "Hộp 1.5kg",
+        "ĐVT": "Hộp",
+        "Định Lượng M10": 0.008,
+        "Tổng Cộng": 0.032
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Súp gà kem ngô (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601067",
+        "Tên Nguyên Liệu": "Cốt gà (550 ml)",
+        "Quy Cách": "Chai 550 ml",
+        "ĐVT": "Chai",
+        "Định Lượng M10": 0.007272727273,
+        "Tổng Cộng": 0.029090909092
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Súp gà kem ngô (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601013",
+        "Tên Nguyên Liệu": "Muối tinh",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.002,
+        "Tổng Cộng": 0.008
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Súp gà kem ngô (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601027",
+        "Tên Nguyên Liệu": "Đường trắng",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.002,
+        "Tổng Cộng": 0.008
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Súp gà kem ngô (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0101002",
+        "Tên Nguyên Liệu": "Xương ống",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.1,
+        "Tổng Cộng": 0.4
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Súp gà kem ngô (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0102065",
+        "Tên Nguyên Liệu": "Lườn gà File (không da, xương, mỡ)",
+        "Quy Cách": "Lườn gà công nghiệp",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.12,
+        "Tổng Cộng": 0.48
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Súp gà kem ngô (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604065",
+        "Tên Nguyên Liệu": "Tiêu hạt đen(loại 1)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.003,
+        "Tổng Cộng": 0.012
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Súp gà kem ngô (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "060487",
+        "Tên Nguyên Liệu": "Mỳ chính Miwon 2kg",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.003,
+        "Tổng Cộng": 0.012
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Súp gà kem ngô (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0603135",
+        "Tên Nguyên Liệu": "Nước mắm nam ngư đệ nhị chai 800ml",
+        "Quy Cách": "Chai 800ml",
+        "ĐVT": "Chai",
+        "Định Lượng M10": 0.0375,
+        "Tổng Cộng": 0.15
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0101022",
+        "Tên Nguyên Liệu": "Tai lợn luộc(thái sẵn)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.15,
+        "Tổng Cộng": 0.6
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201092",
+        "Tên Nguyên Liệu": "Ngó sen",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.2,
+        "Tổng Cộng": 0.8
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201042",
+        "Tên Nguyên Liệu": "dưa chuột",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.4,
+        "Tổng Cộng": 1.6
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201142",
+        "Tên Nguyên Liệu": "Cà rốt Tàu",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.15,
+        "Tổng Cộng": 0.6
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201058",
+        "Tên Nguyên Liệu": "giá",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.05,
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604352",
+        "Tên Nguyên Liệu": "Lạc rang sẵn",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.06,
+        "Tổng Cộng": 0.24
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201059",
+        "Tên Nguyên Liệu": "rau răm",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.03,
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201084",
+        "Tên Nguyên Liệu": "Mùi tây",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.001,
+        "Tổng Cộng": 0.004
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201028",
+        "Tên Nguyên Liệu": "quả chanh",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601520",
+        "Tên Nguyên Liệu": "Dấm trắng Trung Thành",
+        "Quy Cách": "",
+        "ĐVT": "Lít",
+        "Định Lượng M10": 0.05,
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601027",
+        "Tên Nguyên Liệu": "Đường trắng",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.1,
+        "Tổng Cộng": 0.4
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601013",
+        "Tên Nguyên Liệu": "Muối tinh",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0603135",
+        "Tên Nguyên Liệu": "Nước mắm nam ngư đệ nhị chai 800ml",
+        "Quy Cách": "Chai 800ml",
+        "ĐVT": "Chai",
+        "Định Lượng M10": 0.025,
+        "Tổng Cộng": 0.1
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601019",
+        "Tên Nguyên Liệu": "Tương ớt cholimex( can 2l)",
+        "Quy Cách": "",
+        "ĐVT": "can",
+        "Định Lượng M10": 0.005,
+        "Tổng Cộng": 0.02
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201031",
+        "Tên Nguyên Liệu": "Tỏi bóc",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601049",
+        "Tên Nguyên Liệu": "ớt bột",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.0,
+        "Tổng Cộng": 0.0
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nộm ngó sen tai lợn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0202139",
+        "Tên Nguyên Liệu": "lá cọ",
+        "Quy Cách": "Trang trí",
+        "ĐVT": "Lá",
+        "Định Lượng M10": 0.3333333333,
+        "Tổng Cộng": 1.3333333332
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201072",
+        "Tên Nguyên Liệu": "Bắp cải trắng",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.3,
+        "Tổng Cộng": 1.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201079",
+        "Tên Nguyên Liệu": "Cải thảo",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.1,
+        "Tổng Cộng": 0.4
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201048",
+        "Tên Nguyên Liệu": "rau húng chó",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.03,
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201142",
+        "Tên Nguyên Liệu": "Cà rốt Tàu",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.15,
+        "Tổng Cộng": 0.6
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201058",
+        "Tên Nguyên Liệu": "giá",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.15,
+        "Tổng Cộng": 0.6
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201021",
+        "Tên Nguyên Liệu": "hành tây",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.1,
+        "Tổng Cộng": 0.4
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604352",
+        "Tên Nguyên Liệu": "Lạc rang sẵn",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.06,
+        "Tổng Cộng": 0.24
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201102",
+        "Tên Nguyên Liệu": "Hành khô bóc vỏ",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.04,
+        "Tổng Cộng": 0.16
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601018",
+        "Tên Nguyên Liệu": "Dầu mè",
+        "Quy Cách": "250ml/chai",
+        "ĐVT": "chai",
+        "Định Lượng M10": 0.04,
+        "Tổng Cộng": 0.16
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601029",
+        "Tên Nguyên Liệu": "Dầu ớt(hàng TQ, nắp đỏ)",
+        "Quy Cách": "Chai 250ml",
+        "ĐVT": "chai",
+        "Định Lượng M10": 0.08,
+        "Tổng Cộng": 0.32
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604064",
+        "Tên Nguyên Liệu": "Tiêu đen xay",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.005,
+        "Tổng Cộng": 0.02
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201031",
+        "Tên Nguyên Liệu": "Tỏi bóc",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604351",
+        "Tên Nguyên Liệu": "Bột bánh xèo xanh (gói 1kg, thùng 10 gói)",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.15,
+        "Tổng Cộng": 0.6
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604097",
+        "Tên Nguyên Liệu": "Bánh đa nem vuông",
+        "Quy Cách": "Quy cách 50c/tập",
+        "ĐVT": "tập",
+        "Định Lượng M10": 0.6,
+        "Tổng Cộng": 2.4
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0303017",
+        "Tên Nguyên Liệu": "Đậu mơ bìa to",
+        "Quy Cách": "",
+        "ĐVT": "Bìa",
+        "Định Lượng M10": 1.0,
+        "Tổng Cộng": 4.0
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604216",
+        "Tên Nguyên Liệu": "Vừng rang tay (Vừng trắng rang)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201026",
+        "Tên Nguyên Liệu": "rau mùi ta",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.03,
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601027",
+        "Tên Nguyên Liệu": "Đường trắng",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601043",
+        "Tên Nguyên Liệu": "Bột thịt gà knor",
+        "Quy Cách": "",
+        "ĐVT": "hộp",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601520",
+        "Tên Nguyên Liệu": "Dấm trắng Trung Thành",
+        "Quy Cách": "",
+        "ĐVT": "Lít",
+        "Định Lượng M10": 0.065,
+        "Tổng Cộng": 0.26
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601013",
+        "Tên Nguyên Liệu": "Muối tinh",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0603135",
+        "Tên Nguyên Liệu": "Nước mắm nam ngư đệ nhị chai 800ml",
+        "Quy Cách": "Chai 800ml",
+        "ĐVT": "Chai",
+        "Định Lượng M10": 0.0375,
+        "Tổng Cộng": 0.15
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Nem chay Trống Đồng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601019",
+        "Tên Nguyên Liệu": "Tương ớt cholimex( can 2l)",
+        "Quy Cách": "",
+        "ĐVT": "can",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0104043",
+        "Tên Nguyên Liệu": "Cá diêu hồng(đỏ 100%)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 1.3,
+        "Tổng Cộng": 5.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604057",
+        "Tên Nguyên Liệu": "Bột chiên xù (Panko) 1kg/gói, 1T=10kg",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.2,
+        "Tổng Cộng": 0.8
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604105",
+        "Tên Nguyên Liệu": "Cốm khô",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.1,
+        "Tổng Cộng": 0.4
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604055",
+        "Tên Nguyên Liệu": "Bột năng Tài Ký ( 1kg/gói, 1T=10 gói )",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.05,
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604056",
+        "Tên Nguyên Liệu": "Bột chiên giòn Tài Ký 1kg/gói, 1T=10kg",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.1,
+        "Tổng Cộng": 0.4
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604092",
+        "Tên Nguyên Liệu": "Bột mỳ Ngọc Lan ( 1kg/gói, 1T=10kg )",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.03,
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201031",
+        "Tên Nguyên Liệu": "Tỏi bóc",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201095",
+        "Tên Nguyên Liệu": "Gừng củ tàu",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0602113",
+        "Tên Nguyên Liệu": "Dầu ăn Freda 9kg/chai (2 chai/thùng)",
+        "Quy Cách": "",
+        "ĐVT": "Chai",
+        "Định Lượng M10": 0.03333333333,
+        "Tổng Cộng": 0.13333333332
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0105002",
+        "Tên Nguyên Liệu": "Trứng gà đỏ",
+        "Quy Cách": "",
+        "ĐVT": "quả",
+        "Định Lượng M10": 1.5,
+        "Tổng Cộng": 6.0
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601027",
+        "Tên Nguyên Liệu": "Đường trắng",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601180",
+        "Tên Nguyên Liệu": "Hạt nêm Knorr (gói 1.8kg)",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.01111111111,
+        "Tổng Cộng": 0.04444444444
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "060487",
+        "Tên Nguyên Liệu": "Mỳ chính Miwon 2kg",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.005,
+        "Tổng Cộng": 0.02
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604064",
+        "Tên Nguyên Liệu": "Tiêu đen xay",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.002,
+        "Tổng Cộng": 0.008
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601043",
+        "Tên Nguyên Liệu": "Bột thịt gà knor",
+        "Quy Cách": "",
+        "ĐVT": "hộp",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201043",
+        "Tên Nguyên Liệu": "ớt ngố(ớt sừng)",
+        "Quy Cách": "ước tính 22g/bông hoa ớt",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.022,
+        "Tổng Cộng": 0.088
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cá Diêu Hồng chiên cốm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201075",
+        "Tên Nguyên Liệu": "Lá đinh lăng",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.03,
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0102014",
+        "Tên Nguyên Liệu": "Gà trống đông tảo",
+        "Quy Cách": "M10:2.4kg/con. M6: 1,8kg/ con. 1 đĩa nửa con",
+        "ĐVT": "kg",
+        "Định Lượng M10": 1.2,
+        "Tổng Cộng": 4.8
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201052",
+        "Tên Nguyên Liệu": "gừng củ ta",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604081",
+        "Tên Nguyên Liệu": "Quế",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604086",
+        "Tên Nguyên Liệu": "Hoa Hồi",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604080",
+        "Tên Nguyên Liệu": "Thảo quả loại 1",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.005,
+        "Tổng Cộng": 0.02
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604104",
+        "Tên Nguyên Liệu": "mạch nha",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601043",
+        "Tên Nguyên Liệu": "Bột thịt gà knor",
+        "Quy Cách": "",
+        "ĐVT": "hộp",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201218",
+        "Tên Nguyên Liệu": "Hoa lan ( Bông )",
+        "Quy Cách": "",
+        "ĐVT": "Bông",
+        "Định Lượng M10": 1.0,
+        "Tổng Cộng": 4.0
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201142",
+        "Tên Nguyên Liệu": "Cà rốt Tàu",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.05,
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "060487",
+        "Tên Nguyên Liệu": "Mỳ chính Miwon 2kg",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.015,
+        "Tổng Cộng": 0.06
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601013",
+        "Tên Nguyên Liệu": "Muối tinh",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.03,
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601520",
+        "Tên Nguyên Liệu": "Dấm trắng Trung Thành",
+        "Quy Cách": "",
+        "ĐVT": "Lít",
+        "Định Lượng M10": 0.03,
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0602113",
+        "Tên Nguyên Liệu": "Dầu ăn Freda 9kg/chai (2 chai/thùng)",
+        "Quy Cách": "",
+        "ĐVT": "Chai",
+        "Định Lượng M10": 0.03333333333,
+        "Tổng Cộng": 0.13333333332
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604064",
+        "Tên Nguyên Liệu": "Tiêu đen xay",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.002,
+        "Tổng Cộng": 0.008
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0603135",
+        "Tên Nguyên Liệu": "Nước mắm nam ngư đệ nhị chai 800ml",
+        "Quy Cách": "Chai 800ml",
+        "ĐVT": "Chai",
+        "Định Lượng M10": 0.0375,
+        "Tổng Cộng": 0.15
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601016",
+        "Tên Nguyên Liệu": "Dầu hào thần tài LKK",
+        "Quy Cách": "970ml/chai",
+        "ĐVT": "chai",
+        "Định Lượng M10": 0.03092783505,
+        "Tổng Cộng": 0.1237113402
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601017",
+        "Tên Nguyên Liệu": "Lẩu sáu hàng TQ 500ml",
+        "Quy Cách": "",
+        "ĐVT": "chai",
+        "Định Lượng M10": 0.06,
+        "Tổng Cộng": 0.24
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201028",
+        "Tên Nguyên Liệu": "quả chanh",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.03,
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201044",
+        "Tên Nguyên Liệu": "ớt cay",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201045",
+        "Tên Nguyên Liệu": "lá chanh",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.005,
+        "Tổng Cộng": 0.02
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Gà trống Đông Tảo quay rút xương (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201084",
+        "Tên Nguyên Liệu": "Mùi tây",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0103054",
+        "Tên Nguyên Liệu": "U vai bò Úc (hàng tươi)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.5,
+        "Tổng Cộng": 2.0
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201021",
+        "Tên Nguyên Liệu": "hành tây",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.15,
+        "Tổng Cộng": 0.6
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604065",
+        "Tên Nguyên Liệu": "Tiêu hạt đen(loại 1)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.03,
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601016",
+        "Tên Nguyên Liệu": "Dầu hào thần tài LKK",
+        "Quy Cách": "970ml/chai",
+        "ĐVT": "chai",
+        "Định Lượng M10": 0.05154639175,
+        "Tổng Cộng": 0.206185567
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601017",
+        "Tên Nguyên Liệu": "Lẩu sáu hàng TQ 500ml",
+        "Quy Cách": "",
+        "ĐVT": "chai",
+        "Định Lượng M10": 0.1,
+        "Tổng Cộng": 0.4
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604047",
+        "Tên Nguyên Liệu": "Mật ong",
+        "Quy Cách": "Mật ong Tây Bắc 600ml/chai",
+        "ĐVT": "chai",
+        "Định Lượng M10": 0.03333333333,
+        "Tổng Cộng": 0.13333333332
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601027",
+        "Tên Nguyên Liệu": "Đường trắng",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "060487",
+        "Tên Nguyên Liệu": "Mỳ chính Miwon 2kg",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604345",
+        "Tên Nguyên Liệu": "Bột nở banking soda (hộp 400gr)",
+        "Quy Cách": "",
+        "ĐVT": "Hộp",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0105002",
+        "Tên Nguyên Liệu": "Trứng gà đỏ",
+        "Quy Cách": "",
+        "ĐVT": "quả",
+        "Định Lượng M10": 1.0,
+        "Tổng Cộng": 4.0
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0602113",
+        "Tên Nguyên Liệu": "Dầu ăn Freda 9kg/chai (2 chai/thùng)",
+        "Quy Cách": "",
+        "ĐVT": "Chai",
+        "Định Lượng M10": 0.03333333333,
+        "Tổng Cộng": 0.13333333332
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0303023",
+        "Tên Nguyên Liệu": "Bánh Bao",
+        "Quy Cách": "",
+        "ĐVT": "cái",
+        "Định Lượng M10": 10.0,
+        "Tổng Cộng": 40.0
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601015",
+        "Tên Nguyên Liệu": "Sốt tiêu đen(hàng LKK)",
+        "Quy Cách": "230g/lọ",
+        "ĐVT": "lọ",
+        "Định Lượng M10": 0.1304347826,
+        "Tổng Cộng": 0.5217391304
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604170",
+        "Tên Nguyên Liệu": "Bơ pháp(thỏi vàng)",
+        "Quy Cách": "250g/thỏi",
+        "ĐVT": "Thỏi",
+        "Định Lượng M10": 0.08,
+        "Tổng Cộng": 0.32
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201031",
+        "Tên Nguyên Liệu": "Tỏi bóc",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.05,
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604055",
+        "Tên Nguyên Liệu": "Bột năng Tài Ký ( 1kg/gói, 1T=10 gói )",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.03,
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201043",
+        "Tên Nguyên Liệu": "ớt ngố(ớt sừng)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.03,
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Bò sốt tiêu đen và bánh bao (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601044",
+        "Tên Nguyên Liệu": "Sốt nâu ( sốt demi)",
+        "Quy Cách": "",
+        "ĐVT": "hộp",
+        "Định Lượng M10": 0.03,
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0104013",
+        "Tên Nguyên Liệu": "Mực mai phi lê",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.5,
+        "Tổng Cộng": 2.0
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0105002",
+        "Tên Nguyên Liệu": "Trứng gà đỏ",
+        "Quy Cách": "",
+        "ĐVT": "quả",
+        "Định Lượng M10": 1.5,
+        "Tổng Cộng": 6.0
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604056",
+        "Tên Nguyên Liệu": "Bột chiên giòn Tài Ký 1kg/gói, 1T=10kg",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.15,
+        "Tổng Cộng": 0.6
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604349",
+        "Tên Nguyên Liệu": "Bột bắp Tài Ký (gói 1kg)",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.05,
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604055",
+        "Tên Nguyên Liệu": "Bột năng Tài Ký ( 1kg/gói, 1T=10 gói )",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.05,
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601036",
+        "Tên Nguyên Liệu": "Bột cát xì Hồng Kong 3.8kg/Hộp, 1T=4H",
+        "Quy Cách": "3.8kg/hộp",
+        "ĐVT": "hộp",
+        "Định Lượng M10": 0.002631578947,
+        "Tổng Cộng": 0.010526315788
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604057",
+        "Tên Nguyên Liệu": "Bột chiên xù (Panko) 1kg/gói, 1T=10kg",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.05,
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201142",
+        "Tên Nguyên Liệu": "Cà rốt Tàu",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.1,
+        "Tổng Cộng": 0.4
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0602113",
+        "Tên Nguyên Liệu": "Dầu ăn Freda 9kg/chai (2 chai/thùng)",
+        "Quy Cách": "",
+        "ĐVT": "Chai",
+        "Định Lượng M10": 0.03333333333,
+        "Tổng Cộng": 0.13333333332
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604064",
+        "Tên Nguyên Liệu": "Tiêu đen xay",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.002,
+        "Tổng Cộng": 0.008
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601027",
+        "Tên Nguyên Liệu": "Đường trắng",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "060487",
+        "Tên Nguyên Liệu": "Mỳ chính Miwon 2kg",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.005,
+        "Tổng Cộng": 0.02
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604170",
+        "Tên Nguyên Liệu": "Bơ pháp(thỏi vàng)",
+        "Quy Cách": "250g/thỏi",
+        "ĐVT": "Thỏi",
+        "Định Lượng M10": 0.08,
+        "Tổng Cộng": 0.32
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201031",
+        "Tên Nguyên Liệu": "Tỏi bóc",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.05,
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601019",
+        "Tên Nguyên Liệu": "Tương ớt cholimex( can 2l)",
+        "Quy Cách": "",
+        "ĐVT": "can",
+        "Định Lượng M10": 0.015,
+        "Tổng Cộng": 0.06
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201084",
+        "Tên Nguyên Liệu": "Mùi tây",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Mực chiên xù (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201218",
+        "Tên Nguyên Liệu": "Hoa lan ( Bông )",
+        "Quy Cách": "",
+        "ĐVT": "Bông",
+        "Định Lượng M10": 1.0,
+        "Tổng Cộng": 4.0
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Xôi Hoàng phố (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0301006",
+        "Tên Nguyên Liệu": "Gạo nếp nhung",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.55,
+        "Tổng Cộng": 2.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Xôi Hoàng phố (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604093",
+        "Tên Nguyên Liệu": "Bột nghệ Hoàng Thịnh 400gram/gói",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.075,
+        "Tổng Cộng": 0.3
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Xôi Hoàng phố (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601013",
+        "Tên Nguyên Liệu": "Muối tinh",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Xôi Hoàng phố (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0602113",
+        "Tên Nguyên Liệu": "Dầu ăn Freda 9kg/chai (2 chai/thùng)",
+        "Quy Cách": "",
+        "ĐVT": "Chai",
+        "Định Lượng M10": 0.003333333333,
+        "Tổng Cộng": 0.013333333332
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Xôi Hoàng phố (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201102",
+        "Tên Nguyên Liệu": "Hành khô bóc vỏ",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.15,
+        "Tổng Cộng": 0.6
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Xôi Hoàng phố (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604060",
+        "Tên Nguyên Liệu": "Nước cốt dừa Wonderfarm (400ml/lon)",
+        "Quy Cách": "lon 400g",
+        "ĐVT": "lon",
+        "Định Lượng M10": 0.0875,
+        "Tổng Cộng": 0.35
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Xôi Hoàng phố (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201055",
+        "Tên Nguyên Liệu": "lá nếp",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Xôi Hoàng phố (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604001",
+        "Tên Nguyên Liệu": "Ruốc thịt lợn(loại 1)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.035,
+        "Tổng Cộng": 0.14
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cải chíp xào nấm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201056",
+        "Tên Nguyên Liệu": "cải chíp Đà Lạt",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 1.3,
+        "Tổng Cộng": 5.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cải chíp xào nấm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604063",
+        "Tên Nguyên Liệu": "Nấm hương loại 1",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.025,
+        "Tổng Cộng": 0.1
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cải chíp xào nấm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201031",
+        "Tên Nguyên Liệu": "Tỏi bóc",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.1,
+        "Tổng Cộng": 0.4
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cải chíp xào nấm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601013",
+        "Tên Nguyên Liệu": "Muối tinh",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.05,
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cải chíp xào nấm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601027",
+        "Tên Nguyên Liệu": "Đường trắng",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.05,
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cải chíp xào nấm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "060487",
+        "Tên Nguyên Liệu": "Mỳ chính Miwon 2kg",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.015,
+        "Tổng Cộng": 0.06
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cải chíp xào nấm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601180",
+        "Tên Nguyên Liệu": "Hạt nêm Knorr (gói 1.8kg)",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.01666666667,
+        "Tổng Cộng": 0.06666666668
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cải chíp xào nấm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0602113",
+        "Tên Nguyên Liệu": "Dầu ăn Freda 9kg/chai (2 chai/thùng)",
+        "Quy Cách": "",
+        "ĐVT": "Chai",
+        "Định Lượng M10": 0.01111111111,
+        "Tổng Cộng": 0.04444444444
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cải chíp xào nấm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604055",
+        "Tên Nguyên Liệu": "Bột năng Tài Ký ( 1kg/gói, 1T=10 gói )",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cải chíp xào nấm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601016",
+        "Tên Nguyên Liệu": "Dầu hào thần tài LKK",
+        "Quy Cách": "970ml/chai",
+        "ĐVT": "chai",
+        "Định Lượng M10": 0.05154639175,
+        "Tổng Cộng": 0.206185567
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cải chíp xào nấm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601166",
+        "Tên Nguyên Liệu": "Kikoman (hàng Nhật, chai 1,6lit)",
+        "Quy Cách": "",
+        "ĐVT": "Chai",
+        "Định Lượng M10": 0.025,
+        "Tổng Cộng": 0.1
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cải chíp xào nấm (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0603135",
+        "Tên Nguyên Liệu": "Nước mắm nam ngư đệ nhị chai 800ml",
+        "Quy Cách": "Chai 800ml",
+        "ĐVT": "Chai",
+        "Định Lượng M10": 0.0375,
+        "Tổng Cộng": 0.15
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Canh măng móng giò (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0101025",
+        "Tên Nguyên Liệu": "móng giò",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.4,
+        "Tổng Cộng": 1.6
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Canh măng móng giò (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0202138",
+        "Tên Nguyên Liệu": "Măng vầu khô (đã ngâm)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.4,
+        "Tổng Cộng": 1.6
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Canh măng móng giò (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201102",
+        "Tên Nguyên Liệu": "Hành khô bóc vỏ",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Canh măng móng giò (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201046",
+        "Tên Nguyên Liệu": "hành lá",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.05,
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Canh măng móng giò (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201071",
+        "Tên Nguyên Liệu": "Mùi tàu",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Canh măng móng giò (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201026",
+        "Tên Nguyên Liệu": "rau mùi ta",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.02,
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Canh măng móng giò (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0603135",
+        "Tên Nguyên Liệu": "Nước mắm nam ngư đệ nhị chai 800ml",
+        "Quy Cách": "Chai 800ml",
+        "ĐVT": "Chai",
+        "Định Lượng M10": 0.0375,
+        "Tổng Cộng": 0.15
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Canh măng móng giò (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "060487",
+        "Tên Nguyên Liệu": "Mỳ chính Miwon 2kg",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Canh măng móng giò (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601180",
+        "Tên Nguyên Liệu": "Hạt nêm Knorr (gói 1.8kg)",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.01111111111,
+        "Tổng Cộng": 0.04444444444
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Canh măng móng giò (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601013",
+        "Tên Nguyên Liệu": "Muối tinh",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Định Lượng M10": 0.01,
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Canh măng móng giò (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604064",
+        "Tên Nguyên Liệu": "Tiêu đen xay",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.005,
+        "Tổng Cộng": 0.02
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Canh măng móng giò (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0602113",
+        "Tên Nguyên Liệu": "Dầu ăn Freda 9kg/chai (2 chai/thùng)",
+        "Quy Cách": "",
+        "ĐVT": "Chai",
+        "Định Lượng M10": 0.01111111111,
+        "Tổng Cộng": 0.04444444444
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Canh măng móng giò (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601027",
+        "Tên Nguyên Liệu": "Đường trắng",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.005,
+        "Tổng Cộng": 0.02
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Canh măng móng giò (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0101002",
+        "Tên Nguyên Liệu": "Xương ống",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.15,
+        "Tổng Cộng": 0.6
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Cơm trắng (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0301011",
+        "Tên Nguyên Liệu": "Gạo Bắc hương",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.4,
+        "Tổng Cộng": 1.6
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Chè trân châu long nhãn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604088",
+        "Tên Nguyên Liệu": "Trân châu nhỏ",
+        "Quy Cách": "Trân châu nhỏ khô",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.06,
+        "Tổng Cộng": 0.24
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Chè trân châu long nhãn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604142",
+        "Tên Nguyên Liệu": "trân châu to",
+        "Quy Cách": "Trân châu to tươi",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.1,
+        "Tổng Cộng": 0.4
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Chè trân châu long nhãn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604091",
+        "Tên Nguyên Liệu": "Long nhãn loại 1",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.03,
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Chè trân châu long nhãn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0201055",
+        "Tên Nguyên Liệu": "lá nếp",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.015,
+        "Tổng Cộng": 0.06
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Chè trân châu long nhãn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604054",
+        "Tên Nguyên Liệu": "Đường phèn",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Định Lượng M10": 0.2,
+        "Tổng Cộng": 0.8
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Chè trân châu long nhãn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604061",
+        "Tên Nguyên Liệu": "Bột béo Tài Ký (nhãn đỏ, gói 1kg)",
+        "Quy Cách": "",
+        "ĐVT": "Gói",
+        "Định Lượng M10": 0.05,
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Chè trân châu long nhãn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0604060",
+        "Tên Nguyên Liệu": "Nước cốt dừa Wonderfarm (400ml/lon)",
+        "Quy Cách": "lon 400g",
+        "ĐVT": "lon",
+        "Định Lượng M10": 0.25,
+        "Tổng Cộng": 1.0
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Chè trân châu long nhãn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0404001",
+        "Tên Nguyên Liệu": "Sữa hoa hồng",
+        "Quy Cách": "369ml/lọ",
+        "ĐVT": "lọ",
+        "Định Lượng M10": 0.27100271,
+        "Tổng Cộng": 1.08401084
+      },
+      {
+        "Menu": "TVTĐ V3.3",
+        "Tên Món": "Chè trân châu long nhãn (TVTĐ V3.3)",
+        "Số Mâm": 4,
+        "Mã FAST": "0601031",
+        "Tên Nguyên Liệu": "vani",
+        "Quy Cách": "100 ống/hộp",
+        "ĐVT": "hộp",
+        "Định Lượng M10": 0.005,
+        "Tổng Cộng": 0.02
+      }
+    ],
+    "tong_hop": [
+      {
+        "Nhóm NVL": "NVL chính",
+        "Mã FAST": "0102014",
+        "Tên Nguyên Liệu": "Gà trống đông tảo",
+        "Quy Cách": "M10:2.4kg/con. M6: 1,8kg/ con. 1 đĩa nửa con",
+        "ĐVT": "kg",
+        "Tổng Cộng": 4.8
+      },
+      {
+        "Nhóm NVL": "NVL chính",
+        "Mã FAST": "0102065",
+        "Tên Nguyên Liệu": "Lườn gà File (không da, xương, mỡ)",
+        "Quy Cách": "Lườn gà công nghiệp",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.48
+      },
+      {
+        "Nhóm NVL": "NVL chính",
+        "Mã FAST": "0104043",
+        "Tên Nguyên Liệu": "Cá diêu hồng(đỏ 100%)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 5.2
+      },
+      {
+        "Nhóm NVL": "NVL chính",
+        "Mã FAST": "0104013",
+        "Tên Nguyên Liệu": "Mực mai phi lê",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 2.0
+      },
+      {
+        "Nhóm NVL": "NVL chính",
+        "Mã FAST": "0604001",
+        "Tên Nguyên Liệu": "Ruốc thịt lợn(loại 1)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.14
+      },
+      {
+        "Nhóm NVL": "NVL chính",
+        "Mã FAST": "0103054",
+        "Tên Nguyên Liệu": "U vai bò Úc (hàng tươi)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 2.0
+      },
+      {
+        "Nhóm NVL": "NVL chính",
+        "Mã FAST": "0101022",
+        "Tên Nguyên Liệu": "Tai lợn luộc(thái sẵn)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.6
+      },
+      {
+        "Nhóm NVL": "NVL chính",
+        "Mã FAST": "0101025",
+        "Tên Nguyên Liệu": "móng giò",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 1.6
+      },
+      {
+        "Nhóm NVL": "NVL chính",
+        "Mã FAST": "0101002",
+        "Tên Nguyên Liệu": "Xương ống",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 1.0
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201142",
+        "Tên Nguyên Liệu": "Cà rốt Tàu",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 2.2
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201072",
+        "Tên Nguyên Liệu": "Bắp cải trắng",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 1.2
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201079",
+        "Tên Nguyên Liệu": "Cải thảo",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.4
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201042",
+        "Tên Nguyên Liệu": "dưa chuột",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 1.6
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201056",
+        "Tên Nguyên Liệu": "cải chíp Đà Lạt",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 5.2
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201026",
+        "Tên Nguyên Liệu": "rau mùi ta",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201021",
+        "Tên Nguyên Liệu": "hành tây",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 1.0
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201046",
+        "Tên Nguyên Liệu": "hành lá",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201102",
+        "Tên Nguyên Liệu": "Hành khô bóc vỏ",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.84
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201031",
+        "Tên Nguyên Liệu": "Tỏi bóc",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.96
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201095",
+        "Tên Nguyên Liệu": "Gừng củ tàu",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201052",
+        "Tên Nguyên Liệu": "gừng củ ta",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201044",
+        "Tên Nguyên Liệu": "ớt cay",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201043",
+        "Tên Nguyên Liệu": "ớt ngố(ớt sừng)",
+        "Quy Cách": "ước tính 22g/bông hoa ớt",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.208
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201058",
+        "Tên Nguyên Liệu": "giá",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.8
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0105002",
+        "Tên Nguyên Liệu": "Trứng gà đỏ",
+        "Quy Cách": "",
+        "ĐVT": "quả",
+        "Tổng Cộng": 18.4
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0303017",
+        "Tên Nguyên Liệu": "Đậu mơ bìa to",
+        "Quy Cách": "",
+        "ĐVT": "Bìa",
+        "Tổng Cộng": 4.0
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0303023",
+        "Tên Nguyên Liệu": "Bánh Bao",
+        "Quy Cách": "",
+        "ĐVT": "cái",
+        "Tổng Cộng": 40.0
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0604105",
+        "Tên Nguyên Liệu": "Cốm khô",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.4
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0301011",
+        "Tên Nguyên Liệu": "Gạo Bắc hương",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 1.6
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0301006",
+        "Tên Nguyên Liệu": "Gạo nếp nhung",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 2.2
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0604086",
+        "Tên Nguyên Liệu": "Hoa Hồi",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201218",
+        "Tên Nguyên Liệu": "Hoa lan ( Bông )",
+        "Quy Cách": "",
+        "ĐVT": "Bông",
+        "Tổng Cộng": 8.0
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201075",
+        "Tên Nguyên Liệu": "Lá đinh lăng",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201071",
+        "Tên Nguyên Liệu": "Mùi tàu",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201084",
+        "Tên Nguyên Liệu": "Mùi tây",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.124
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201045",
+        "Tên Nguyên Liệu": "lá chanh",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.02
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0202139",
+        "Tên Nguyên Liệu": "lá cọ",
+        "Quy Cách": "Trang trí",
+        "ĐVT": "Lá",
+        "Tổng Cộng": 1.333
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201055",
+        "Tên Nguyên Liệu": "lá nếp",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.1
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201028",
+        "Tên Nguyên Liệu": "quả chanh",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201048",
+        "Tên Nguyên Liệu": "rau húng chó",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Nhóm NVL": "NVL phụ",
+        "Mã FAST": "0201059",
+        "Tên Nguyên Liệu": "rau răm",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Nhóm NVL": "Đồ khô",
+        "Mã FAST": "0604063",
+        "Tên Nguyên Liệu": "Nấm hương loại 1",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.1
+      },
+      {
+        "Nhóm NVL": "Đồ khô",
+        "Mã FAST": "0604088",
+        "Tên Nguyên Liệu": "Trân châu nhỏ",
+        "Quy Cách": "Trân châu nhỏ khô",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.24
+      },
+      {
+        "Nhóm NVL": "Đồ khô",
+        "Mã FAST": "0604142",
+        "Tên Nguyên Liệu": "trân châu to",
+        "Quy Cách": "Trân châu to tươi",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.4
+      },
+      {
+        "Nhóm NVL": "Đồ khô",
+        "Mã FAST": "0604097",
+        "Tên Nguyên Liệu": "Bánh đa nem vuông",
+        "Quy Cách": "Quy cách 50c/tập",
+        "ĐVT": "tập",
+        "Tổng Cộng": 2.4
+      },
+      {
+        "Nhóm NVL": "Đồ khô",
+        "Mã FAST": "0604091",
+        "Tên Nguyên Liệu": "Long nhãn loại 1",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Nhóm NVL": "Đồ khô",
+        "Mã FAST": "0604216",
+        "Tên Nguyên Liệu": "Vừng rang tay (Vừng trắng rang)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Nhóm NVL": "Đồ khô",
+        "Mã FAST": "0604104",
+        "Tên Nguyên Liệu": "mạch nha",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Nhóm NVL": "Đồ khô",
+        "Mã FAST": "0601031",
+        "Tên Nguyên Liệu": "vani",
+        "Quy Cách": "100 ống/hộp",
+        "ĐVT": "hộp",
+        "Tổng Cộng": 0.02
+      },
+      {
+        "Nhóm NVL": "Đồ khô",
+        "Mã FAST": "0604352",
+        "Tên Nguyên Liệu": "Lạc rang sẵn",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.48
+      },
+      {
+        "Nhóm NVL": "Đồ khô",
+        "Mã FAST": "0202138",
+        "Tên Nguyên Liệu": "Măng vầu khô (đã ngâm)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 1.6
+      },
+      {
+        "Nhóm NVL": "Đồ khô",
+        "Mã FAST": "0201092",
+        "Tên Nguyên Liệu": "Ngó sen",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.8
+      },
+      {
+        "Nhóm NVL": "Đồ khô",
+        "Mã FAST": "0604081",
+        "Tên Nguyên Liệu": "Quế",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.04
+      },
+      {
+        "Nhóm NVL": "Đồ khô",
+        "Mã FAST": "0604080",
+        "Tên Nguyên Liệu": "Thảo quả loại 1",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.02
+      },
+      {
+        "Nhóm NVL": "Đồ khô",
+        "Mã FAST": "0604065",
+        "Tên Nguyên Liệu": "Tiêu hạt đen(loại 1)",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.132
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601013",
+        "Tên Nguyên Liệu": "Muối tinh",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Tổng Cộng": 0.568
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0604054",
+        "Tên Nguyên Liệu": "Đường phèn",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.8
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601027",
+        "Tên Nguyên Liệu": "Đường trắng",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.828
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "060487",
+        "Tên Nguyên Liệu": "Mỳ chính Miwon 2kg",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Tổng Cộng": 0.252
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601180",
+        "Tên Nguyên Liệu": "Hạt nêm Knorr (gói 1.8kg)",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Tổng Cộng": 0.156
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0603135",
+        "Tên Nguyên Liệu": "Nước mắm nam ngư đệ nhị chai 800ml",
+        "Quy Cách": "Chai 800ml",
+        "ĐVT": "Chai",
+        "Tổng Cộng": 0.85
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601016",
+        "Tên Nguyên Liệu": "Dầu hào thần tài LKK",
+        "Quy Cách": "970ml/chai",
+        "ĐVT": "chai",
+        "Tổng Cộng": 0.536
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601019",
+        "Tên Nguyên Liệu": "Tương ớt cholimex( can 2l)",
+        "Quy Cách": "",
+        "ĐVT": "can",
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601520",
+        "Tên Nguyên Liệu": "Dấm trắng Trung Thành",
+        "Quy Cách": "",
+        "ĐVT": "Lít",
+        "Tổng Cộng": 0.58
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601015",
+        "Tên Nguyên Liệu": "Sốt tiêu đen(hàng LKK)",
+        "Quy Cách": "230g/lọ",
+        "ĐVT": "lọ",
+        "Tổng Cộng": 0.522
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0604064",
+        "Tên Nguyên Liệu": "Tiêu đen xay",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.064
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601049",
+        "Tên Nguyên Liệu": "ớt bột",
+        "Quy Cách": "",
+        "ĐVT": "kg",
+        "Tổng Cộng": 0.0
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0602113",
+        "Tên Nguyên Liệu": "Dầu ăn Freda 9kg/chai (2 chai/thùng)",
+        "Quy Cách": "",
+        "ĐVT": "Chai",
+        "Tổng Cộng": 0.636
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601018",
+        "Tên Nguyên Liệu": "Dầu mè",
+        "Quy Cách": "250ml/chai",
+        "ĐVT": "chai",
+        "Tổng Cộng": 0.16
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601029",
+        "Tên Nguyên Liệu": "Dầu ớt(hàng TQ, nắp đỏ)",
+        "Quy Cách": "Chai 250ml",
+        "ĐVT": "chai",
+        "Tổng Cộng": 0.32
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0604047",
+        "Tên Nguyên Liệu": "Mật ong",
+        "Quy Cách": "Mật ong Tây Bắc 600ml/chai",
+        "ĐVT": "chai",
+        "Tổng Cộng": 0.133
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0404001",
+        "Tên Nguyên Liệu": "Sữa hoa hồng",
+        "Quy Cách": "369ml/lọ",
+        "ĐVT": "lọ",
+        "Tổng Cộng": 1.084
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601044",
+        "Tên Nguyên Liệu": "Sốt nâu ( sốt demi)",
+        "Quy Cách": "",
+        "ĐVT": "hộp",
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0604351",
+        "Tên Nguyên Liệu": "Bột bánh xèo xanh (gói 1kg, thùng 10 gói)",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Tổng Cộng": 0.6
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0604061",
+        "Tên Nguyên Liệu": "Bột béo Tài Ký (nhãn đỏ, gói 1kg)",
+        "Quy Cách": "",
+        "ĐVT": "Gói",
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0604349",
+        "Tên Nguyên Liệu": "Bột bắp Tài Ký (gói 1kg)",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Tổng Cộng": 0.2
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0604056",
+        "Tên Nguyên Liệu": "Bột chiên giòn Tài Ký 1kg/gói, 1T=10kg",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Tổng Cộng": 1.0
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0604057",
+        "Tên Nguyên Liệu": "Bột chiên xù (Panko) 1kg/gói, 1T=10kg",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Tổng Cộng": 1.0
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601036",
+        "Tên Nguyên Liệu": "Bột cát xì Hồng Kong 3.8kg/Hộp, 1T=4H",
+        "Quy Cách": "3.8kg/hộp",
+        "ĐVT": "hộp",
+        "Tổng Cộng": 0.011
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0604092",
+        "Tên Nguyên Liệu": "Bột mỳ Ngọc Lan ( 1kg/gói, 1T=10kg )",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Tổng Cộng": 0.12
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0604093",
+        "Tên Nguyên Liệu": "Bột nghệ Hoàng Thịnh 400gram/gói",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Tổng Cộng": 0.3
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0604055",
+        "Tên Nguyên Liệu": "Bột năng Tài Ký ( 1kg/gói, 1T=10 gói )",
+        "Quy Cách": "",
+        "ĐVT": "gói",
+        "Tổng Cộng": 0.84
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601058",
+        "Tên Nguyên Liệu": "Bột nền gà Knor (1.5kg/Hộp, 1T=6H)",
+        "Quy Cách": "Hộp 1.5kg",
+        "ĐVT": "Hộp",
+        "Tổng Cộng": 0.032
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0604345",
+        "Tên Nguyên Liệu": "Bột nở banking soda (hộp 400gr)",
+        "Quy Cách": "",
+        "ĐVT": "Hộp",
+        "Tổng Cộng": 0.08
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601043",
+        "Tên Nguyên Liệu": "Bột thịt gà knor",
+        "Quy Cách": "",
+        "ĐVT": "hộp",
+        "Tổng Cộng": 0.24
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601067",
+        "Tên Nguyên Liệu": "Cốt gà (550 ml)",
+        "Quy Cách": "Chai 550 ml",
+        "ĐVT": "Chai",
+        "Tổng Cộng": 0.029
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0604170",
+        "Tên Nguyên Liệu": "Bơ pháp(thỏi vàng)",
+        "Quy Cách": "250g/thỏi",
+        "ĐVT": "Thỏi",
+        "Tổng Cộng": 0.64
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601166",
+        "Tên Nguyên Liệu": "Kikoman (hàng Nhật, chai 1,6lit)",
+        "Quy Cách": "",
+        "ĐVT": "Chai",
+        "Tổng Cộng": 0.1
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0601017",
+        "Tên Nguyên Liệu": "Lẩu sáu hàng TQ 500ml",
+        "Quy Cách": "",
+        "ĐVT": "chai",
+        "Tổng Cộng": 0.64
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0604210",
+        "Tên Nguyên Liệu": "Ngô kem(hàng VN)",
+        "Quy Cách": "Hộp 450gr",
+        "ĐVT": "Hộp",
+        "Tổng Cộng": 1.889
+      },
+      {
+        "Nhóm NVL": "Gia vị",
+        "Mã FAST": "0604060",
+        "Tên Nguyên Liệu": "Nước cốt dừa Wonderfarm (400ml/lon)",
+        "Quy Cách": "lon 400g",
+        "ĐVT": "lon",
+        "Tổng Cộng": 1.35
+      }
+    ],
+    "ngay_luu": "13/09/2026 17:05"
+  }
+}
