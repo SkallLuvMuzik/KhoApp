@@ -1,0 +1,23 @@
+# ============================================================
+# ÉP CỨNG THEME TỐI (Navy & Gold) — KHÔNG đổi theo chế độ sáng/tối của hệ
+# điều hành/trình duyệt người dùng.
+# ============================================================
+# Mặc định Streamlit tự đổi theme sáng/tối theo máy người dùng, khiến phần
+# "chrome" gốc (thanh trên cùng, nút Deploy, khung menu...) chuyển sang nền
+# trắng khi máy ở chế độ sáng — trong khi phần nội dung app.py/common.py đã
+# bị CSS ép tối theo theme "Dark Elegant - Navy & Gold", gây lệch/vỡ giao
+# diện như ảnh chụp. Khai báo theme ở đây giúp TOÀN BỘ Streamlit (kể cả các
+# phần chưa custom CSS tới) luôn dùng đúng bảng màu tối này, không phụ thuộc
+# cấu hình máy người dùng.
+#
+# LƯU Ý: file này phải nằm đúng đường dẫn "<thư mục gốc chứa app.py>/.streamlit/config.toml"
+# và Streamlit CHỈ đọc file này lúc khởi động -> sau khi thêm/sửa file này,
+# phải RESTART lại app (tắt hẳn rồi chạy lại `streamlit run app.py`, không
+# phải chỉ refresh trình duyệt) thì theme mới có hiệu lực.
+[theme]
+base = "dark"
+primaryColor = "#d4af37"
+backgroundColor = "#0a0f1c"
+secondaryBackgroundColor = "#121b30"
+textColor = "#eef2f9"
+font = "sans serif"
